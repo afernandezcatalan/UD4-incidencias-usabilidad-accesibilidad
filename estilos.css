@@ -1,0 +1,84 @@
+/* Completa el código css*/
+*{
+  box-sizing: border-box;
+  margin:0;
+  color: #212121;
+  font-family: "Century Gothic", sans-serif;
+}
+
+html, body{
+  height: 100vh;
+  background-color: #E7F4EA;
+}
+
+.principal{
+  display: grid;
+  grid-template-areas: 
+    "cabecera"
+    "cuerpo"
+    "pie";
+  grid-template-rows: auto 2fr auto;
+  min-height: 100dvh;
+}
+
+.cabecera{
+  grid-area: cabecera;
+  background-color: #95CBA1;
+  text-align: center;
+  padding: 1rem;
+
+}
+
+.cuerpo{
+  grid-area: cuerpo;
+  padding: 1rem;
+
+}
+
+.pie{
+  grid-area: pie;
+
+}
+
+.formulario{
+  display: flex;
+  flex-direction: column;
+  border: 0px solid red;
+
+  justify-content: space-between;
+  align-items: center;
+}
+
+fieldset{
+  border: 2px solid #95CBA1;
+  border-radius: 10px;
+
+  display: grid;
+  grid-template-columns: repeat(2 1fr);
+  grid-template-rows: repeat(16 1fr);
+
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+[hidden] { display: none !important; }
+
+.error { color: #b3261e; font-size: 0.9rem; margin: 0.25rem 0 0; }
+[aria-invalid="true"] { border: 2px solid #b3261e; }
+.contador { color: #555; font-size: 0.85rem; margin: 0.25rem 0 0; }
+
+.resumen-errores {
+  border: 2px solid #b3261e;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+.resumen-errores h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+
+.confirmacion {
+  background: #e7f4ea;
+  border: 2px solid #1e7a3a;
+  border-radius: 8px;
+  padding: 1rem;
+}

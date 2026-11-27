@@ -1,24 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UD4. Test usabilidad y accesibilidad</title>
     <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/formulario.js" defer></script>
 </head>
 <body>
+    <div class="principal">
+
+    <header class="cabecera">
+        <h1>UD4. Test usabilidad y accesibilidad</h1>
+    </header>
     <!--COMPLETA EL CÓDIGO HTML-->
     <!--Etiquetas para el formulario-->
-    <fieldset>
-        <legend>Prioridad *</legend>
-        <input type="radio" id="prio-baja" name="prioridad" value="baja" required>
-        <label for="prio-baja">Baja</label>
-        <input type="radio" id="prio-media" name="prioridad" value="media">
-        <label for="prio-media">Media</label>
-        <input type="radio" id="prio-alta" name="prioridad" value="alta">
-        <label for="prio-alta">Alta</label>
-    </fieldset>
-    
+    <main class="cuerpo">
+
+        <form action="" id="form-incidencia" class="formulario">
+            <fieldset>
+                <legend>Prioridad *</legend>
+
+                <!-- Nombre y apellidos-->
+
+                    <label for="nombre-apellidos">Nombre y apellidos</label>
+                    <input type="text" id="nombre-apellidos" required>
+
+                 <!--Email-->
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" required>
+              
+
+                 <!--Ubicación-->
+
+                    <label for="ubicacion">Ubicación</label>
+                    <input type="text" id="ubicacion" required>
+
+                 <!--Tipo-->
+
+                    <label for="tipo">Tipo de incidencia</label>
+                    <input type="text" id="tipo" required>
+
+                 <!--Inventario-->
+
+                    <label for="inventario">Nº de inventario</label>
+                    <input type="text" id="inventario" required>
+              
+
+                <!--Niveles de la incidencia--> 
+                <div class"grupo-botones" role="group" aria-label="Niveles de prioridad" aria-describedby="Niveles de prioridad de la incidencia">
+                    <input type="radio" id="prio-baja" name="prioridad" value="baja" required>
+                    <label for="prio-baja">Baja</label>
+                    <input type="radio" id="prio-media" name="prioridad" value="media">
+                    <label for="prio-media">Media</label>
+                    <input type="radio" id="prio-alta" name="prioridad" value="alta">
+                    <label for="prio-alta">Alta</label>
+                </div>
+
+                <!--Fecha-->
+
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" required>
+                <!--Descripción-->
+                <label for="descripcion">Descripción</label>
+                <textarea name="descripcion" id="descripcion" cols="100" rows="3"></textarea>
+
+                <div role="group" aria-describedby="Botoes de acción para enviar la incidencia">
+                    <button type="submit" id="enviar">Enviar</button>
+                    <button type="reset" id="limpiar">Limpiar</button>
+                </div>
+            </fieldset>
+    </form>
+    </main>
+    <footer class="pie">Desarrollado por Alicia</footer>
+    </div>
 </body>
-<script src="./js/formulario.js" type="module"></script>
 </html>
